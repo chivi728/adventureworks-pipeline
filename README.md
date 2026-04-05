@@ -123,4 +123,4 @@ Never commit credentials to GitHub. For production use, store them in a `.env` f
 ---
 
 ## 👤 Author
-Jose — Data Engineering Portfolio Project
+Jose Reina — Data Engineering Portfolio Project
